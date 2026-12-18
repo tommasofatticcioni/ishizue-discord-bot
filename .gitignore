@@ -1,0 +1,13 @@
+# secrets
+.env
+.env.local
+*.env
+!.env.example
+
+# dependencies
+node_modules/
+.pnpm-store/
+
+# logs
+logs/
+*.log

@@ -1,0 +1,20 @@
+{
+    "name": "ishizue-discord-bot",
+    "private": true,
+    "license": "Apache-2.0",
+    "type": "module",
+    "engines": {
+        "node": ">=24"
+    },
+    "scripts": {
+        "dev": "pnpm --filter @ishizue/demo dev",
+        "start": "pnpm --filter @ishizue/demo start",
+        "commands:deploy": "pnpm --filter @ishizue/demo run commands:deploy",
+        "typecheck": "pnpm -r typecheck"
+    },
+    "devDependencies": {
+        "@types/node": "^26.6.12",
+        "tsx": "^4.23.16",
+        "typescript": "^7.0.2"
+    }
+}

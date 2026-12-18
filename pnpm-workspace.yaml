@@ -1,0 +1,8 @@
+packages:
+  - "apps/*"
+  - "packages/*"
+  - "modules/*"
+allowBuilds:
+  esbuild: true
+catalog:
+  discord.js: ^14.28.1
